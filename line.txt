@@ -1,0 +1,1 @@
+By 2027, the AI on call will page itself at 3 a.m., fix the outage, and write the postmortem blaming the human who deployed on a Friday.
